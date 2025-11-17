@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>Boraware Embed</title>
+
+  <!-- BORAWARE LOG SCRIPT -->
+  <script type="text/javascript">
+    var protect_id = 'j109';
+  </script>
+  <script async type="text/javascript" src="https://script.boraware.kr/protect_script_v2.js"></script>
+  <noscript>
+    <img src="https://script.boraware.kr/protect_nbora.php?protect_id=j109" style="display:none;width:0;height:0;" border="0" />
+  </noscript>
+  <!-- END OF BORAWARE LOG SCRIPT -->
+
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 0;
+      height: 0;
+      overflow: hidden;
+    }
+  </style>
+</head>
+<body></body>
+</html>
